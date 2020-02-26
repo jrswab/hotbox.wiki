@@ -5,5 +5,5 @@ If you have any ideas on how to make this better please let me know or submit a 
 
 ## Contents:
 - [Starting a New Witness](https://github.com/jrswab/hotbox/wiki/Start-a-New-Witness)
-- [Update a Current Hotbox](#updating-a-current-hotbox-instance)
+- [Update a Current Hotbox](https://github.com/jrswab/hotbox/wiki/Updating-a-Current-Hotbox-Instance)
 - [Move a Non-Hotbox Witness to the Hotbox](#moving-a-non-hotbox-existing-witness-to-the-hotbox)
