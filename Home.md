@@ -7,3 +7,4 @@ If you have any ideas on how to make this better please let me know or submit a 
 - [Starting a New Witness](https://github.com/jrswab/hotbox/wiki/Start-a-New-Witness)
 - [Update a Current Hotbox](https://github.com/jrswab/hotbox/wiki/Updating-a-Current-Hotbox-Instance)
 - [Move a Non-Hotbox Witness to the Hotbox](https://github.com/jrswab/hotbox/wiki/Updating-a-Current-Hotbox-Instance)
+- [Commands & Miscellany](https://github.com/jrswab/hotbox/wiki/Commands-&-Miscellany)
