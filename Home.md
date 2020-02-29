@@ -8,4 +8,5 @@ If you have any ideas on how to make this better please let me know or submit a 
 - [Update a Current Hotbox](https://github.com/jrswab/hotbox/wiki/Updating-a-Current-Hotbox-Instance)
 - [Move a Non-Hotbox Witness to the Hotbox](https://github.com/jrswab/hotbox/wiki/Updating-a-Current-Hotbox-Instance)
 - [Creating a Public RPC Node](https://github.com/jrswab/hotbox/wiki/Creating-a-Public-RPC-Node)
+- [Creating a Seed Node](https://github.com/jrswab/hotbox/wiki/Creating-a-Seed-Node)
 - [Commands & Miscellany](https://github.com/jrswab/hotbox/wiki/Commands-&-Miscellany)
