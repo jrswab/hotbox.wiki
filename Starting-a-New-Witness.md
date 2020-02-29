@@ -1,4 +1,3 @@
-## Starting up a new witness
 I'll be making a new walk through video with these updates as soon as development is complete with the new features. If at anytime while using this guide, these instructions are unclear or you get stuck please message me on Discord.
 1. Login to your new server; the host should provide you with root access details.
 2. [Download the latest release of setup.sh](https://github.com/jrswab/hotbox/releases)
